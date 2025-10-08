@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co.com/j9gjdZMh/1889f24d3ac27e2a671867e8b18d1b82.jpg",
+    "title": "Zen Notes",
+    "companyName": "Nimbus Labs",
+    "id": 1,
+    "description": "Minimal note-taking with encrypted sync.",
+    "size": 19,
+    "reviews": 1233,
+    "ratingAvg": 3.91,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 244 },
+      { "name": "2 star", "count": 263 },
+      { "name": "3 star", "count": 267 },
+      { "name": "4 star", "count": 243 },
+      { "name": "5 star", "count": 216 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/p5m7Gr2/e4884b8e1f755046ff16e50435408ac8.jpg",
+    "title": "FitTrack Pro",
+    "companyName": "Atlas Health",
+    "id": 2,
+    "description": "All-in-one fitness tracker and habit coach.",
+    "size": 26,
+    "reviews": 2466,
+    "ratingAvg": 4.18,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 364 },
+      { "name": "2 star", "count": 390 },
+      { "name": "3 star", "count": 396 },
+      { "name": "4 star", "count": 515 },
+      { "name": "5 star", "count": 801 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/3516BV9d/282603134d5043bced8a27f44bc16622.jpg",
+    "title": "PhotoSpark",
+    "companyName": "PixelForge",
+    "id": 3,
+    "description": "Quick edits, filters, and AI background remover.",
+    "size": 33,
+    "reviews": 3699,
+    "ratingAvg": 4.35,
+    "downloads": "6M",
+    "ratings": [
+      { "name": "1 star", "count": 439 },
+      { "name": "2 star", "count": 470 },
+      { "name": "3 star", "count": 477 },
+      { "name": "4 star", "count": 823 },
+      { "name": "5 star", "count": 1490 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/jP1TjSFX/57703c7e31af44d97b020de3df13178c.jpg",
+    "title": "MealMind",
+    "companyName": "KitchenIQ",
+    "id":4,
+    "description": "Smart meal planning with grocery lists and macros.",
+    "size": 40,
+    "reviews": 4932,
+    "ratingAvg": 4.5,
+    "downloads": "9M",
+    "ratings": [
+      { "name": "1 star", "count": 526 },
+      { "name": "2 star", "count": 563 },
+      { "name": "3 star", "count": 572 },
+      { "name": "4 star", "count": 1201 },
+      { "name": "5 star", "count": 2070 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RkCYdxZQ/fddc5be2d4cc0ccc3ac835416c1a1e6a.jpg",
+    "title": "TripTide",
+    "companyName": "Voyagio",
+    "id": 5,
+    "description": "Plan trips, split costs, and discover local gems.",
+    "size": 47,
+    "reviews": 6165,
+    "ratingAvg": 4.64,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 586 },
+      { "name": "2 star", "count": 628 },
+      { "name": "3 star", "count": 640 },
+      { "name": "4 star", "count": 1608 },
+      { "name": "5 star", "count": 2703 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/v4SHbJgF/af7b479630ad6f268700d307334fb0c3.jpg",
+    "title": "BudgetBuddy",
+    "companyName": "Cedar Fintech",
+    "id": 6,
+    "description": "Envelope budgeting made simple and social.",
+    "size": 54,
+    "reviews": 7398,
+    "ratingAvg": 3.91,
+    "downloads": "9M",
+    "ratings": [
+      { "name": "1 star", "count": 1464 },
+      { "name": "2 star", "count": 1576 },
+      { "name": "3 star", "count": 1596 },
+      { "name": "4 star", "count": 1455 },
+      { "name": "5 star", "count": 1307 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zHbppJHD/955c4ee378da66b179fe96027c76f113.jpg",
+    "title": "LangLeap",
+    "companyName": "Polyglot Play",
+    "id": 7,
+    "description": "Bite-size language lessons with spaced repetition.",
+    "size": 61,
+    "reviews": 8631,
+    "ratingAvg": 4.18,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 1274 },
+      { "name": "2 star", "count": 1366 },
+      { "name": "3 star", "count": 1386 },
+      { "name": "4 star", "count": 1802 },
+      { "name": "5 star", "count": 2803 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/v49vFRMn/b4e7dde02e437cc88dd43fdeedc84c3a.jpg",
+    "title": "CalmBreath",
+    "companyName": "Serenica",
+    "id": 8,
+    "description": "Guided breathing for stress and sleep.",
+    "size": 68,
+    "reviews": 9864,
+    "ratingAvg": 4.35,
+    "downloads": "9M",
+    "ratings": [
+      { "name": "1 star", "count": 1171 },
+      { "name": "2 star", "count": 1254 },
+      { "name": "3 star", "count": 1274 },
+      { "name": "4 star", "count": 2197 },
+      { "name": "5 star", "count": 2968 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Qv6rfV2c/c9bc47857543c5cc9721d56a42f2e6d3.jpg",
+    "title": "TaskNest",
+    "companyName": "Oak & Owl",
+    "id": 9,
+    "description": "Kanban tasks, checklists, and focus timers.",
+    "size": 75,
+    "reviews": 11097,
+    "ratingAvg": 4.5,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 1185 },
+      { "name": "2 star", "count": 1269 },
+      { "name": "3 star", "count": 1291 },
+      { "name": "4 star", "count": 2710 },
+      { "name": "5 star", "count": 4642 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MDt4xRQc/145e2fdc5caf3c11813f935361bab3b5.jpg",
+    "title": "StoryBeat",
+    "companyName": "AudioArc",
+    "id": 1010,
+    "description": "Turn your notes into narrated podcasts.",
+    "size": 82,
+    "reviews": 12330,
+    "ratingAvg": 4.64,
+    "downloads": "6M",
+    "ratings": [
+      { "name": "1 star", "count": 1173 },
+      { "name": "2 star", "count": 1258 },
+      { "name": "3 star", "count": 1280 },
+      { "name": "4 star", "count": 3220 },
+      { "name": "5 star", "count": 6399 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/KjNVvHZT/bf87adc01d32267bbb453b46f440fad9.jpg",
+    "title": "CryptoPeek",
+    "companyName": "Blockwatch",
+    "id": 1011,
+    "description": "Portfolio tracker with on-chain alerts.",
+    "size": 89,
+    "reviews": 13563,
+    "ratingAvg": 3.91,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 2686 },
+      { "name": "2 star", "count": 2891 },
+      { "name": "3 star", "count": 2934 },
+      { "name": "4 star", "count": 2672 },
+      { "name": "5 star", "count": 2380 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/S4ym0bRC/a77037996bd31ef73995977210533489.jpg",
+    "title": "Gardenly",
+    "companyName": "Sprouty",
+    "id": 1012,
+    "description": "Plant care reminders and disease ID.",
+    "size": 96,
+    "reviews": 14796,
+    "ratingAvg": 4.18,
+    "downloads": "6M",
+    "ratings": [
+      { "name": "1 star", "count": 2185 },
+      { "name": "2 star", "count": 2341 },
+      { "name": "3 star", "count": 2376 },
+      { "name": "4 star", "count": 3092 },
+      { "name": "5 star", "count": 5802 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/JWJpQ1WK/07c8f9c7599f75f125542e8e3d6e0e70.jpg",
+    "title": "HomeGuard",
+    "companyName": "NestSecure",
+    "id": 1013,
+    "description": "Smart camera hub with instant alerts.",
+    "size": 103,
+    "reviews": 16029,
+    "ratingAvg": 4.35,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 1903 },
+      { "name": "2 star", "count": 2037 },
+      { "name": "3 star", "count": 2069 },
+      { "name": "4 star", "count": 3564 },
+      { "name": "5 star", "count": 8456 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/5W8k37zB/80cb058ff4820ad2d06fed659d23375e.jpg",
+    "title": "MindMosaic",
+    "companyName": "CortexWorks",
+    "id": 1014,
+    "description": "Visual mind maps with live collaboration.",
+    "size": 110,
+    "reviews": 17262,
+    "ratingAvg": 4.5,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 1845 },
+      { "name": "2 star", "count": 1977 },
+      { "name": "3 star", "count": 2011 },
+      { "name": "4 star", "count": 4216 },
+      { "name": "5 star", "count": 92213 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/67D50vr1/3fd28fc92e52c1a73dc8cb7fd353c326.jpg",
+    "title": "ChefCam",
+    "companyName": "Panorama Apps",
+    "id": 1015,
+    "description": "Hands-free recipe mode with voice steps.",
+    "size": 117,
+    "reviews": 18495,
+    "ratingAvg": 4.64,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 1759 },
+      { "name": "2 star", "count": 1885 },
+      { "name": "3 star", "count": 1918 },
+      { "name": "4 star", "count": 4831 },
+      { "name": "5 star", "count": 8102 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/YT7QN5KY/d87b4fd5140eb4ffa50aedd9dbdf69a9.jpg",
+    "title": "Sketcha",
+    "companyName": "Ink & Byte",
+    "id": 1016,
+    "description": "Vector sketching with layers and export.",
+    "size": 124,
+    "reviews": 19728,
+    "ratingAvg": 3.91,
+    "downloads": "6M",
+    "ratings": [
+      { "name": "1 star", "count": 3900 },
+      { "name": "2 star", "count": 4197 },
+      { "name": "3 star", "count": 4254 },
+      { "name": "4 star", "count": 3877 },
+      { "name": "5 star", "count": 3500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ZzWxpYsB/b15d7d6bfb0fae431b702210de41596a.jpg",
+    "title": "RouteRunner",
+    "companyName": "StrideWorks",
+    "id": 1017,
+    "description": "Run GPS, cadence, and coaching cues.",
+    "size": 131,
+    "reviews": 20961,
+    "ratingAvg": 4.18,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 3150 },
+      { "name": "2 star", "count": 3377 },
+      { "name": "3 star", "count": 3430 },
+      { "name": "4 star", "count": 4465 },
+      { "name": "5 star", "count": 6539 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/TS9DMTX/ec8fe140235e0ee7de45ecfdb3558837.jpg",
+    "title": "StudyPulse",
+    "companyName": "LightHouse EDU",
+    "id": 1018,
+    "description": "Pomodoro study timers with stats.",
+    "size": 138,
+    "reviews": 22194,
+    "ratingAvg": 4.35,
+    "downloads": "6M",
+    "ratings": [
+      { "name": "1 star", "count": 2633 },
+      { "name": "2 star", "count": 2819 },
+      { "name": "3 star", "count": 2873 },
+      { "name": "4 star", "count": 4947 },
+      { "name": "5 star", "count": 9922 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/d4SdzdSr/a6cc4046855053e3e04feae9b851a7ad.jpg",
+    "title": "DailyDevo",
+    "companyName": "FaithFlow",
+    "id": 1019,
+    "description": "Short daily devotionals and reading plans.",
+    "size": 145,
+    "reviews": 23427,
+    "ratingAvg": 4.5,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 2502 },
+      { "name": "2 star", "count": 2677 },
+      { "name": "3 star", "count": 2727 },
+      { "name": "4 star", "count": 5722 },
+      { "name": "5 star", "count": 11799 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/wZb39NrH/f7e3ba21b28fa281dbb2feaa771c8612.jpg",
+    "title": "CleanSweep",
+    "companyName": "Nimbus Tools",
+    "id": 1020,
+    "description": "Phone cleaner, organizer, and battery saver.",
+    "size": 152,
+    "reviews": 24660,
+    "ratingAvg": 4.64,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 2347 },
+      { "name": "2 star", "count": 2519 },
+      { "name": "3 star", "count": 2560 },
+      { "name": "4 star", "count": 6440 },
+      { "name": "5 star", "count": 10794 }
+    ]
+  }
+]
