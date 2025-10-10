@@ -1,85 +1,110 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Bannerpng from '../assets/hero.png';
 import Playstore from '../assets/playstore.png';
 import Appstore from '../assets/appstore.png';
 import useApps from '../Hook/useApps';
 import AppsCard from './AppsCard';
+import { Link } from 'react-router';
+import Loader from '../Componets/Loader';
 
 const Home = () => {
   const { apps } = useApps();
-  
-  // const featureApps = apps.slice(0, 6);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setLoading(false), 200);
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (loading) return <Loader text="Loading Home Page..." />;
 
   return (
     <div>
+      {/* Hero Section */}
       <div className="md:p-10 p-5 max-w-[1140px] mx-auto">
-        <div>
-          <h1 className="md:text-6xl text-3xl font-bold text-center mb-5">
-            We Build <br />
-            <span className="text-[#814fe8]">Productive</span> Apps
-          </h1>
-          <p className="text-center mb-5 md:px-30 px-15">
-            {' '}
-            At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter,
-            and more exciting.Our goal is to turn your ideas into digital experiences that truly
-            make an impact.
-          </p>
+        <h1 className="md:text-6xl text-3xl font-bold text-center mb-5">
+          We Build <br />
+          <span className="text-[#814fe8]">Productive</span> Apps
+        </h1>
+        <p className="text-center mb-5 md:px-30 px-5">
+          At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
+        </p>
+
+        {/* Store Buttons */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-5 mb-10">
+          <a
+            href="https://play.google.com/store"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center border border-gray-300 rounded-md px-5 py-2 hover:bg-gray-100 transition"
+          >
+            <img src={Playstore} alt="PlayStore" className="w-6 h-6" />
+            <span className="ml-2 font-semibold">PlayStore</span>
+          </a>
+
+          <a
+            href="https://www.apple.com/app-store/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center border border-gray-300 rounded-md px-5 py-2 hover:bg-gray-100 transition"
+          >
+            <img src={Appstore} alt="AppStore" className="w-6 h-6" />
+            <span className="ml-2 font-semibold">AppStore</span>
+          </a>
         </div>
-        <div className="flex items-center justify-center gap-10 mb-10">
-          <div className="flex items-center border-1 border-gray-300 rounded-md px-5 py-1">
-            <img src={Playstore} alt="" />
-            <h1 className="ml-2">PlayStore</h1>
-          </div>
-          <div className="flex items-center border-1 border-gray-300 rounded-md px-5 py-1">
-            <img src={Appstore} alt="" />
-            <h1 className="ml-2">AppStore</h1>
-          </div>
-        </div>
-        <img className="max-w-xl w-full mx-auto" src={Bannerpng} alt="" />
+
+        {/* Hero Banner */}
+        <img className="max-w-xl w-full mx-auto" src={Bannerpng} alt="Banner" />
       </div>
-      {/* review banner */}
-      <div className="bg-linear-to-r/srgb from-[#6933e4] to-[#9a5ef1] md:-mt-10 -mt-5">
-        <div className="max-w-[1140px] mx-auto text-center">
-          <div className="md:p-5 py-10">
-            <h1 className="text-[#fff] md:text-4xl text-xl font-bold">
-              Trusted by Millions, Built for You
-            </h1>
-          </div>
-        </div>
-        {/* review */}
-        <div>
-          <div className="max-w-[1140px] mx-auto grid md:grid-cols-3 grid-rows-1 md:space-y-6 space-y-6 text-center p-5">
-            <div className="text-[#bdbdbd] space-y-2">
-              <p>Total Downloads</p>
-              <p className="text-6xl text-[#fff] font-bold">29.6M</p>
-              <p>21% more than last month</p>
+
+      {/* Trusted Section */}
+      <div className="bg-gradient-to-r from-[#6933e4] to-[#9a5ef1] md:-mt-10 -mt-5">
+        <div className="max-w-[1140px] mx-auto text-center md:p-5 py-5 mt-5">
+          <h1 className="text-white md:text-4xl text-xl font-bold">
+            Trusted by Millions, Built for You
+          </h1>
+
+          {/* Review Cards */}
+          <div className="max-w-[1140px] mx-auto grid md:grid-cols-3 grid-cols-1 gap-6 mt-10 text-center">
+            <div className="bg-opacity-10 rounded-md p-5 space-y-2">
+              <p className="text-[#bdbdbd]">Total Downloads</p>
+              <p className="text-6xl text-white font-bold">29.6M</p>
+              <p className="text-[#bdbdbd]">21% more than last month</p>
             </div>
-            <div className="text-[#bdbdbd] space-y-2">
-              <p>Total Downloads</p>
-              <p className="text-6xl text-[#fff] font-bold">29.6M</p>
-              <p>21% more than last month</p>
+            <div className="bg-opacity-10 rounded-md p-5 space-y-2">
+              <p className="text-[#bdbdbd]">Total Reviews</p>
+              <p className="text-6xl text-white font-bold">906K</p>
+              <p className="text-[#bdbdbd]">46% more than last month</p>
             </div>
-            <div className="text-[#bdbdbd] space-y-2">
-              <p>Total Downloads</p>
-              <p className="text-6xl text-[#fff] font-bold">29.6M</p>
-              <p>21% more than last month</p>
+            <div className="bg-opacity-10 rounded-md p-5 space-y-2">
+              <p className="text-[#bdbdbd]">Active Apps</p>
+              <p className="text-6xl text-white font-bold">132+</p>
+              <p className="text-[#bdbdbd]">31 more will Launch</p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Apps Card */}
-     <div>
-      <div className='text-center mt-10 space-y-5'>
-            <h1 className='text-5xl font-bold'>Trending Apps</h1>
+      {/* Apps Section */}
+      <div>
+        <div className="text-center mt-10 space-y-5">
+          <h1 className="text-5xl font-bold">Trending Apps</h1>
           <p>Explore All Trending Apps on the Market developed by us</p>
         </div>
-       <div className="min-h-[calc(100vh-285px)] max-w-6xl mx-auto grid md:grid-cols-4 grid-cols-1 p-3 gap-5 mt-10">
-        {Array.isArray(apps) && apps.map(app => (
-  <AppsCard key={app.id} apps={app} />
-))}
+        <div className="min-h-[calc(100vh-285px)] max-w-6xl mx-auto grid md:grid-cols-4 sm:grid-cols-2 grid-cols-1 p-3 gap-5 mt-10">
+          {Array.isArray(apps) &&
+            apps.slice(0, 8).map((app) => (
+              <div key={app.id}>
+                <AppsCard apps={app} />
+              </div>
+            ))}
+        </div>
+        <Link to={'/apps'}>
+          <button className="flex justify-center items-center mx-auto mt-5 bg-gradient-to-r from-[#6933e4] to-[#9a5ef1] px-5 py-2 rounded-md text-white md:text-2xl text-xl hover:opacity-90 transition">
+            Show All Apps
+          </button>
+        </Link>
       </div>
-     </div>
     </div>
   );
 };
