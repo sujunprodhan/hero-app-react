@@ -3,11 +3,12 @@ import { getIteam } from '../Utilities/Localstorage';
 import AllInstallation from './AllInstallation';
 import Loader from '../Componets/Loader';
 import { toast } from 'react-toastify';
+import { Link } from 'react-router';
 
 const Installation = () => {
   const [installData, setInstallData] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [sortOrder, setSortOrder] = useState(''); 
+  const [sortOrder, setSortOrder] = useState('');
 
   useEffect(() => {
     const data = getIteam();
@@ -60,7 +61,8 @@ const Installation = () => {
     px-4 py-2 rounded w-full sm:w-auto text-center sm:text-left
     border 
     focus:outline-none focus:ring-2 
-    bg-white">
+    bg-white"
+        >
           <option value="">Sort by Downloads</option>
           <option value="low">Low to High</option>
           <option value="high">High to Low</option>
@@ -70,7 +72,12 @@ const Installation = () => {
       {/* Apps List */}
       <div className="space-y-4">
         {sortedData.length === 0 ? (
-          <p className="text-center text-xl py-10">No Installed Apps</p>
+          <div className='text-center'>
+            <p className="text-center text-[#001931] font-bold text-2xl py-10">Apps Not Funded</p>
+            <Link to={'/'}>
+              <button className="bg-linear-to-r from-[#814fe8] to-[#9b66ef] px-3 py-2 rounded-md text-[#fff]">Go Back!</button>
+            </Link>
+          </div>
         ) : (
           sortedData.map((app) => (
             <AllInstallation
