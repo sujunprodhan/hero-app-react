@@ -12,7 +12,7 @@ const Home = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 200);
+    const timer = setTimeout(() => setLoading(false), 500);
     return () => clearTimeout(timer);
   }, []);
 
@@ -31,7 +31,7 @@ const Home = () => {
           more exciting.
         </p>
 
-        {/* Store Buttons */}
+        {/* Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-5 mb-10">
           <a
             href="https://play.google.com/store"
@@ -87,7 +87,8 @@ const Home = () => {
       </div>
 
       {/* Apps Section */}
-      <div>
+      {
+        loading ? <Loader text="Loading Home Page..." /> : <div>
         <div className="text-center mt-10 space-y-5">
           <h1 className="text-5xl font-bold">Trending Apps</h1>
           <p>Explore All Trending Apps on the Market developed by us</p>
@@ -106,6 +107,8 @@ const Home = () => {
           </button>
         </Link>
       </div>
+      }
+      
     </div>
   );
 };

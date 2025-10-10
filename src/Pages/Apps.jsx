@@ -14,12 +14,12 @@ const Apps = () => {
     return () => clearTimeout(timer);
   }, []);
 
+  // loading search
   useEffect(() => {
-    if (search === '') return; 
     setLoading(true);
     const timer = setTimeout(() => setLoading(false), 400);
     return () => clearTimeout(timer);
-  }, [search]);
+  }, [search]); 
 
   const term = search.trim().toLowerCase();
   const searchApps = term
@@ -33,8 +33,8 @@ const Apps = () => {
         <p>Explore All Apps on the Market developed by us. We code for Millions</p>
       </div>
 
-      {/* Search input */}
-      <div className="md:flex flex-row text-center space-y-2 max-w-[1140px] mx-auto justify-between ">
+      {/* Search */}
+      <div className="md:flex flex-row text-center space-y-2 max-w-[1140px] mx-auto justify-between">
         <p className='md:text-2xl text-xl font-semibold'>({searchApps.length}) Apps Found</p>
         <input
           value={search}
@@ -45,22 +45,24 @@ const Apps = () => {
         />
       </div>
 
-      {/* Loader */}
-      {loading ? (
-        <Loader text="Loading Apps..." />
-      ) : searchApps.length === 0 ? (
-        <AppsNotFound />
-      ) : (
-        <div className="max-w-[1140px] mx-auto">
-          <div className="min-h-[calc(100vh-285px)] max-w-6xl mx-auto grid md:grid-cols-4 grid-cols-1 p-3 gap-5 mt-10">
+
+      <div className="max-w-[1140px] mx-auto min-h-[calc(100vh-285px)] p-3 mt-10">
+        {loading ? (
+          <div className="flex justify-center items-center h-full">
+            <Loader text="Loading Apps..." />
+          </div>
+        ) : searchApps.length === 0 ? (
+          <AppsNotFound />
+        ) : (
+          <div className="grid md:grid-cols-4 grid-cols-1 gap-5">
             {searchApps.map((app) => (
               <div key={app.id}>
                 <AppsCard apps={app} />
               </div>
             ))}
           </div>
-        </div>
-      )}
+        )}
+      </div>
     </div>
   );
 };

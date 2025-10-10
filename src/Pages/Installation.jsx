@@ -7,7 +7,7 @@ import { toast } from 'react-toastify';
 const Installation = () => {
   const [installData, setInstallData] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [sortOrder, setSortOrder] = useState(''); // '' | 'low' | 'high'
+  const [sortOrder, setSortOrder] = useState(''); 
 
   useEffect(() => {
     const data = getIteam();
@@ -67,7 +67,7 @@ const Installation = () => {
         </select>
       </div>
 
-      {/* Installed Apps List */}
+      {/* Apps List */}
       <div className="space-y-4">
         {sortedData.length === 0 ? (
           <p className="text-center text-xl py-10">No Installed Apps</p>

@@ -16,6 +16,7 @@ import {
   YAxis,
   ComposedChart,
 } from 'recharts';
+import AppsNotFound from './AppsNotFound';
 
 const AppDetails = () => {
   const { apps } = useApps();
@@ -33,7 +34,7 @@ const AppDetails = () => {
   }, [id]);
 
   if (loading) return <Loader text="Loading App Details..." />;
-  if (!newApps) return <div className="text-center text-xl py-20">App not found</div>;
+  if (!newApps) return <div className="text-center text-xl py-20"><AppsNotFound/> </div>;
 
   const { image, title, ratingAvg, reviews, companyName, downloads, description, ratings, size } =
     newApps;
