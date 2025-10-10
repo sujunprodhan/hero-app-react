@@ -15,7 +15,7 @@ import {
   XAxis,
   YAxis,
   ComposedChart,
-} from "recharts";
+} from 'recharts';
 
 const AppDetails = () => {
   const { apps } = useApps();
@@ -101,28 +101,20 @@ const AppDetails = () => {
           </h2>
 
           <div className="max-w-7xl mx-auto">
-        <ResponsiveContainer width={500} height={400}>
-  <ComposedChart
-    layout="vertical"
-    data={[...ratings].sort(
-      (a, b) => parseInt(b.name) - parseInt(a.name)
-    )}
-    margin={{ top: 20, right: 20, bottom: 20, left: 20 }}
-  >
-    <CartesianGrid stroke="#f5f5f5" />
-    <XAxis type="number" />
-    <YAxis dataKey="name" type="category" />
-    <Tooltip />
-    <Bar 
-      dataKey="count" 
-      fill="#ff7300" 
-      barSize={20} 
-      radius={[10, 10, 10, 10]} 
-    />
-  </ComposedChart>
-</ResponsiveContainer>
-
-      </div>
+            <ResponsiveContainer width={500} height={400}>
+              <ComposedChart
+                layout="vertical"
+                data={[...ratings].sort((a, b) => parseInt(b.name) - parseInt(a.name))}
+                margin={{ top: 20, right: 20, bottom: 20, left: 20 }}
+              >
+                <CartesianGrid stroke="#f5f5f5" />
+                <XAxis type="number" />
+                <YAxis dataKey="name" type="category" />
+                <Tooltip />
+                <Bar dataKey="count" fill="#ff7300" barSize={20} radius={[10, 10, 10, 10]} />
+              </ComposedChart>
+            </ResponsiveContainer>
+          </div>
         </div>
       )}
 

@@ -27,7 +27,8 @@ const Home = () => {
           <span className="text-[#814fe8]">Productive</span> Apps
         </h1>
         <p className="text-center mb-5 md:px-30 px-5">
-          At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
+          At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and
+          more exciting.
         </p>
 
         {/* Store Buttons */}

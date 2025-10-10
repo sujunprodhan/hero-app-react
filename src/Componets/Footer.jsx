@@ -1,6 +1,9 @@
 import { Link } from 'react-router';
 import Bannerimage from '../assets/logo.png';
 import Gitimage from '../assets/github.png';
+import Facebook from '../assets/fb.png';
+import linkedin from '../assets/linkedin.png';
+import X from '../assets/xx.png';
 
 const Footer = () => {
   return (
@@ -22,7 +25,10 @@ const Footer = () => {
             </Link>
           </li>
           <li>
-            <Link to="/apps" className="hover:text-[#814fe8]  text-white text-whitetransition-colors">
+            <Link
+              to="/apps"
+              className="hover:text-[#814fe8]  text-white text-whitetransition-colors"
+            >
               Apps
             </Link>
           </li>
@@ -33,11 +39,25 @@ const Footer = () => {
           </li>
         </ul>
 
-        <div className="flex gap-3">
-          <a href="https://github.com/sujunprodhan" target="_blank" rel="noopener noreferrer">
-            <img src={Gitimage} alt="GitHub" className="w-6 h-6 hover:scale-110 transition-transform" />
-            <img src={Gitimage} alt="GitHub" className="w-6 h-6 hover:scale-110 transition-transform" />
-          </a>
+        <div className="gap-3">
+          <p className="text-white"> Social Links</p>
+
+          <div className="flex gap-3 mt-3">
+           <Link target='_blank' to={'https://x.com/SujunProdh931://x.com/home'}>
+            <img src={X} alt="X" className="w-6 h-6 hover:scale-110 transition-transform" />
+           </Link>
+           <Link target='_blank' to={'https://www.linkedin.com/in/sujun-prodhan-web-development/'}>
+           <img src={linkedin} alt="linkedin" className="w-6 h-6 hover:scale-110 transition-transform"
+            />
+           </Link>
+            <Link target='_blank' to={'https://www.facebook.com/sujon.prodhan.146'}>
+            <img
+              src={Facebook}
+              alt="Facebook"
+              className="w-6 h-6 hover:scale-110 transition-transform"
+            />
+            </Link>
+          </div>
         </div>
       </div>
 
